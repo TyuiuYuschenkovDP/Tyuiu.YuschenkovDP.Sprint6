@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Tyuiu.YuschenkovDP.Sprint6.Task5.V20.Lib\Tyuiu.YuschenkovDP.Sprint6.Task5.V20.Lib.csproj" />
+  </ItemGroup>
+  <ItemGroup><ProjectReference Include="..\Tyuiu.YuschenkovDP.Sprint6.Task5.V20.Lib\Tyuiu.YuschenkovDP.Sprint6.Task5.V20.Lib.csproj" /><PackageReference Include="WinForms.DataVisualization" Version="1.10.2" /></ItemGroup>
+</Project>
